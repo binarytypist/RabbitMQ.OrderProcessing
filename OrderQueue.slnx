@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrderQueue.Api/OrderQueue.Api.csproj" />
+  <Project Path="OrderQueue.Worker/OrderQueue.Worker.csproj" />
+</Solution>
